@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#681D2C">
+  <meta name="description" content="A beautiful Maharashtrian wedding invitation. Join us to celebrate love, blessings and togetherness.">
+  <title>Aarav &amp; Sayali | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="welcome-screen" id="welcomeScreen" aria-label="Wedding invitation welcome">
+    <div class="welcome-ornament ornament-top" aria-hidden="true">❧ ❀ ❧</div>
+    <div class="welcome-content">
+      <p class="eyebrow">॥ श्री गणेशाय नमः ॥</p>
+      <div class="welcome-art">
+        <img src="assets/images/vitthal-rukmini.svg" alt="Illustration inspired by Vitthal and Rukmini of Pandharpur">
+      </div>
+      <p class="welcome-marathi">श्री विठ्ठल रखुमाईच्या चरणी वंदन करून...</p>
+      <h1>आपले सहर्ष स्वागत आहे</h1>
+      <p class="welcome-subtitle">A celebration of love, tradition &amp; togetherness</p>
+      <button class="btn btn-gold" id="openInvitation" type="button">Open Wedding Invitation <span aria-hidden="true">✧</span></button>
+    </div>
+    <div class="welcome-ornament ornament-bottom" aria-hidden="true">✦ ❀ ✦</div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Wedding invitation home"><span class="brand-mark">॥</span><span id="brandNames">Aarav <i>&amp;</i> Sayali</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#couple">The Couple</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#venue">Venue</a>
+    </nav>
+    <button class="music-control" id="musicToggle" type="button" aria-label="Play wedding music" aria-pressed="false"><span class="music-icon">♫</span><span class="music-label">Music</span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow">॥ श्री गणेशाय नमः ॥</p>
+        <p class="hero-invite" id="heroInvocation">श्री विठ्ठल रखुमाईच्या कृपेने आणि आई-वडिलांच्या आशीर्वादाने</p>
+        <div class="hero-divider"><span>❖</span></div>
+        <p class="script-label">Together with our families</p>
+        <h1 class="couple-names"><span id="groomNameHero">Aarav</span><em>&amp;</em><span id="brideNameHero">Sayali</span></h1>
+        <p class="hero-marathi">शुभविवाह सोहळा</p>
+        <div class="date-ribbon"><span id="weddingDateHero">Sunday, 14 February 2027</span><b>✦</b><span id="weddingTimeHero">11:30 AM onwards</span></div>
+        <a class="btn btn-primary" href="#events">Celebrate With Us <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-side-note">प्रेम • परंपरा • मंगलमय सोहळा</div>
+      <div class="hero-bottom-flower" aria-hidden="true">✿</div>
+    </section>
+
+    <section class="invocation section section-cream">
+      <div class="section-inner narrow">
+        <p class="eyebrow">A sacred beginning</p>
+        <div class="ganesh-symbol" aria-hidden="true">ॐ</div>
+        <h2 class="marathi-heading">श्री गणेशाय नमः</h2>
+        <p class="invocation-copy" id="invitationMessage">श्री विठ्ठल रखुमाईच्या कृपेने आणि आई-वडिलांच्या आशीर्वादाने, आमच्या आयुष्यातील नव्या पर्वाची सुरुवात आपल्या साक्षीने आणि शुभाशीर्वादाने व्हावी, हीच मनापासून इच्छा.</p>
+        <div class="small-divider">❧ ✦ ❧</div>
+      </div>
+    </section>
+
+    <section class="couple section" id="couple">
+      <div class="section-inner">
+        <div class="section-heading"><p class="eyebrow">Two hearts, one beautiful journey</p><h2>Meet the Couple</h2><p class="heading-marathi">आमची सुंदर कहाणी</p></div>
+        <div class="couple-grid">
+          <article class="person-card">
+            <div class="portrait-frame"><img id="groomPhoto" src="assets/images/groom-placeholder.svg" alt="Groom portrait placeholder" loading="lazy"><span class="frame-corner">✧</span></div>
+            <p class="person-role">The Groom</p><h3 id="groomNameCard">Aarav Deshmukh</h3><p class="person-family" id="groomFamilyCard">Son of Mr. &amp; Mrs. Deshmukh</p>
+          </article>
+          <div class="couple-heart" aria-hidden="true"><span>♥</span><small>made for<br>each other</small></div>
+          <article class="person-card">
+            <div class="portrait-frame"><img id="bridePhoto" src="assets/images/bride-placeholder.svg" alt="Bride portrait placeholder" loading="lazy"><span class="frame-corner">✧</span></div>
+            <p class="person-role">The Bride</p><h3 id="brideNameCard">Sayali Kulkarni</h3><p class="person-family" id="brideFamilyCard">Daughter of Mr. &amp; Mrs. Kulkarni</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown-section section">
+      <div class="countdown-overlay"></div>
+      <div class="section-inner countdown-content">
+        <p class="eyebrow">The big day is approaching</p><h2>Counting Every Moment</h2><p class="heading-marathi">मंगलक्षणांची आतुरता...</p>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="count-box"><strong id="days">000</strong><span>Days</span></div>
+          <div class="count-box"><strong id="hours">00</strong><span>Hours</span></div>
+          <div class="count-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div class="count-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+        <p class="countdown-note" id="countdownNote">We can't wait to celebrate with you!</p>
+      </div>
+    </section>
+
+    <section class="events section section-cream" id="events">
+      <div class="section-inner">
+        <div class="section-heading"><p class="eyebrow">Save the dates</p><h2>Wedding Celebrations</h2><p class="heading-marathi">मंगलमय कार्यक्रम</p></div>
+        <div class="events-grid" id="eventsGrid"></div>
+      </div>
+    </section>
+
+    <section class="family section">
+      <div class="section-inner family-inner">
+        <div class="family-art"><img src="assets/images/paithani-motif.svg" alt="" loading="lazy"></div>
+        <div class="family-copy">
+          <p class="eyebrow">With the blessings of our loved ones</p><h2>A Family Celebration</h2>
+          <p class="family-message" id="familyMessage">आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.</p>
+          <div class="family-names">
+            <div><h3>Groom's Family</h3><p id="groomParents">Mr. &amp; Mrs. Deshmukh</p><small id="groomGrandparents"></small></div>
+            <span class="family-flourish">✦</span>
+            <div><h3>Bride's Family</h3><p id="brideParents">Mr. &amp; Mrs. Kulkarni</p><small id="brideGrandparents"></small></div>
+          </div>
+          <p class="blessing-line">आपले प्रेम आणि आशीर्वाद सदैव असेच राहू द्या.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section section-cream" id="gallery">
+      <div class="section-inner">
+        <div class="section-heading"><p class="eyebrow">Moments to cherish forever</p><h2>Our Gallery</h2><p class="heading-marathi">आठवणींचा सुंदर खजिना</p></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="venue section" id="venue">
+      <div class="section-inner">
+        <div class="section-heading"><p class="eyebrow">We would love to see you</p><h2>Join Us at the Celebration</h2><p class="heading-marathi">आपली उपस्थिती प्रार्थनीय आहे</p></div>
+        <div class="venue-card">
+          <div class="venue-details"><span class="venue-icon">⌖</span><p class="eyebrow">Wedding venue</p><h3 id="venueName">The Royal Celebration Lawn</h3><p id="venueAddress">Pune, Maharashtra, India</p><div class="venue-actions"><a class="btn btn-primary" id="directionsLink" href="https://www.google.com/maps" target="_blank" rel="noopener">Get Directions ↗</a><button class="btn btn-outline" id="copyAddress" type="button">Copy Address</button></div><p class="copy-feedback" id="copyFeedback" aria-live="polite"></p></div>
+          <div class="map-frame"><iframe id="venueMap" title="Wedding venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pune%2C%20Maharashtra&output=embed"></iframe></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section section-cream">
+      <div class="closing-inner">
+        <p class="eyebrow">With love &amp; gratitude</p><div class="closing-lotus">✿</div>
+        <h2 id="closingNames">Aarav &amp; Sayali</h2>
+        <p class="closing-marathi">आपली उपस्थिती आणि आशीर्वाद हीच आमच्यासाठी अनमोल भेट आहे.</p>
+        <p class="closing-date" id="closingDate">14 February 2027</p>
+        <div class="small-divider">❧ ✦ ❧</div>
+        <p class="closing-family">With love, the families of <span id="closingFamilyNames">Aarav &amp; Sayali</span></p>
+        <div class="share-actions"><button class="btn btn-primary" id="shareButton" type="button">Share Invitation ↗</button><button class="btn btn-outline" id="printButton" type="button">Download Invitation PDF</button><a class="btn btn-whatsapp" id="whatsappLink" href="#" target="_blank" rel="noopener">WhatsApp Invite</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>॥ श्री विठ्ठल रखुमाई प्रसन्न ॥</p><span>Made with love for a lifetime of togetherness</span><a href="#home" class="back-top" id="backTop" aria-label="Back to top">↑</a></footer>
+
+  <audio id="weddingAudio" preload="none" loop></audio>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo gallery" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close gallery">×</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Previous photo">‹</button>
+    <img id="lightboxImage" src="" alt="">
+    <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Next photo">›</button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
